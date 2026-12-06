@@ -90,3 +90,7 @@ Bu projedeki tüm araştırma verileri **Creative Commons Attribution 4.0 Intern
 
 ---
 *Bu çalışma, tarihin tozlu sayfalarındaki gizli bağlantıları gün yüzüne çıkarmak için başlatılan bağımsız bir akademik girişimdir.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
